@@ -1,0 +1,16 @@
+{
+  "name": "emit® — time, inverted",
+  "short_name": "emit",
+  "description": "Timeless websites. AI drafts, humans decide. Offline-first builder.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#f6f3ec",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+:HL["/showcase/clothing-premium/_next/static/chunks/07hdwq7pg_ts_.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@300;400;500&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"salvage-overshirt","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"piece","h":64,"c":"$Q2"}]]
+0:{"b":"XC-2d-FQb-Sy8u5jZlkyV","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

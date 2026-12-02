@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /studio
+Disallow: /api/
+Disallow: /track
+
+Sitemap: https://diova.co.za/sitemap.xml

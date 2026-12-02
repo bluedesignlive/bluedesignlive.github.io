@@ -1,0 +1,9 @@
+:HL["/showcase/diova-clothing/_next/static/chunks/2iwxt5cbt6bqx.css","style"]
+:HL["/fonts/instrument-serif-400-normal.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/fonts/inter-tight-300-700-normal.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/showcase/diova-clothing/images/product-kimono-denim.jpg","image"]
+:HL["/showcase/diova-clothing/images/product-patchwork-jeans.jpg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"ecru-wide-jean","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"shop","h":64,"c":"$Q2"}]]
+0:{"b":"dV1G5FStJhWYMpE857cuV","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

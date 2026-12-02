@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+3:I[83400,["/showcase/svelte-agency/_next/static/chunks/0r0qczu9gtn~v.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+:HL["/showcase/svelte-agency/site/assets/index-DE61fMGz.css","style",{"crossOrigin":"anonymous"}]
+2:"Atelier Still — considered websites. Write to us at hello@atelierstill.com"
+0:{"rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"stylesheet","href":"/showcase/svelte-agency/site/assets/index-DE61fMGz.css","crossOrigin":"anonymous"}],["$","div",null,{"id":"app"}],["$","noscript",null,{"children":"Atelier Still — considered websites. Write to us at hello@atelierstill.com"}],["$","script",null,{"type":"module","crossOrigin":"anonymous","src":"/showcase/svelte-agency/site/assets/index-_mCp7EHw.js"}]],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"aEaGCzJBhfmEDXbJYe7Y4"}
+5:null

@@ -1,0 +1,6 @@
+:HL["/showcase/diova/_next/static/chunks/42k2lxz4des7m.css","style"]
+:HL["/showcase/diova/_next/static/media/7ebf22b5a21034f8-s.p.3j3877k49yy0l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/showcase/diova/_next/static/media/ab57efd000576a30-s.p.3fofz6dws3mg0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/showcase/diova/_next/static/media/e41d5df559864f9e-s.p.1g73gv09-xcb6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"UEPqnLOzXL0LAgz4KkBlc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

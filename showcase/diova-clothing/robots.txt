@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /order/
+Disallow: /bag
+
+Sitemap: https://diova.co.za/sitemap.xml

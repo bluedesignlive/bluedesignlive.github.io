@@ -1,0 +1,6 @@
+:HL["/showcase/clothing-premium/_next/static/chunks/07hdwq7pg_ts_.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@300;400;500&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap","style"]
+:HL["https://images.pexels.com/photos/36731574/pexels-photo-36731574.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1800&h=1100","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"atelier","h":64,"c":"$Q2"}]]
+0:{"b":"XC-2d-FQb-Sy8u5jZlkyV","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

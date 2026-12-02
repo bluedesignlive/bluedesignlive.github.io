@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:"/showcase/diova-clothing/_next/static/chunks/2rd6xczonv7v_.js"
+4:I[73974,["$3"],"default"]
+5:I[57269,["$3"],"default"]
+a:I[19886,["$3"],""]
+b:I[44762,["$3"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[44762,["$3"],"$f"]
+11:"MetadataBoundary"
+12:I[44762,["$3"],"$11"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"px-5 md:px-10","children":["$","div",null,{"className":"mx-auto max-w-[1600px] pt-16 md:pt-28","children":[["$","span",null,{"className":"label text-ink-soft","children":"404 — Off the cutting table"}],["$","h1",null,{"className":"mt-6 font-display text-[clamp(3rem,10vw,9rem)] leading-[0.84] tracking-[-0.03em]","children":["This piece",["$","br",null,{}],["$","em",null,{"className":"italic","children":"has moved on."}]]}],["$","p",null,{"className":"mt-7 max-w-md text-sm leading-relaxed text-ink-soft","children":"Every DIOVA garment exists once — sometimes that means the page you were looking for has already found its person. The archive is where the rest live."}],["$","div",null,{"className":"mt-9 flex flex-wrap gap-4","children":[["$","$La",null,{"href":"/shop","className":"group flex items-center gap-10 bg-ink px-5 py-4 text-bone transition-colors hover:bg-indigo","children":[["$","span",null,{"className":"label","children":"Enter the archive"}],["$","span",null,{"aria-hidden":true,"className":"transition-transform group-hover:translate-x-1","children":"→"}]]}],["$","$La",null,{"href":"/commissions","className":"border border-ink/25 px-5 py-4","children":["$","span",null,{"className":"label","children":"Commission instead"}]}]]}]]}]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DIOVA — Upcycled Denim & Modern Kimono · Johannesburg"}],["$","meta","1",{"name":"description","content":"DIOVA is a Johannesburg studio reworking denim into one-of-one jackets, kimonos, trousers and objects. Custom clothing, commissions and archive pieces."}],["$","meta","2",{"name":"keywords","content":"DIOVA,upcycled denim,South African fashion,modern kimono,custom clothing Johannesburg,sustainable fashion"}],["$","meta","3",{"property":"og:title","content":"DIOVA — Upcycled Denim & Modern Kimono"}],["$","meta","4",{"property":"og:description","content":"One-of-one clothing reworked in Johannesburg. Denim, kimono studies and commissions."}],["$","meta","5",{"property":"og:image","content":"https://diova.co.za/showcase/diova-clothing/images/hero.jpg"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"DIOVA — Upcycled Denim & Modern Kimono"}],["$","meta","9",{"name":"twitter:description","content":"One-of-one clothing reworked in Johannesburg. Denim, kimono studies and commissions."}],["$","meta","10",{"name":"twitter:image","content":"https://diova.co.za/showcase/diova-clothing/images/hero.jpg"}]]}]}],null]}],null]}],"p":"$@13","v":null,"s":"$8"}},"a":"$@14","u":"$@15","b":"dV1G5FStJhWYMpE857cuV"}
+d:null
+15:true
+8:300
+8:C
+14:0
+6:"$undefined"
+13:"$undefined"
+e:"$undefined"
