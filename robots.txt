@@ -1,0 +1,7 @@
+# bluedesign — Happy Lufuno Ramoba
+# Everything on this site is public and crawlable.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://bluedesignlive.github.io/sitemap.xml

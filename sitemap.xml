@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap for https://bluedesignlive.github.io — bluedesign, the freelance
+  practice of Happy Lufuno Ramoba.
+
+  Every URL below is derived only from real, verified source. No invented slugs:
+    - src/App.tsx       -> portfolio routes: / , /work, /showcase, /services,
+                           /pricing, /about, /contact, /work/:slug
+    - src/data/site.ts  -> projects[].slug -> /work/<slug>
+                           showcase[].slug -> /showcase/<slug>/
+
+  Note on live HTTP status: on GitHub Pages the SPA routes (/work, /services,
+  /pricing, /about, /contact, /work/<slug>) are served by the 404.html SPA
+  fallback and resolve client-side; the /showcase/<slug>/ pages are real static
+  builds (HTTP 200). All are reachable via real <a href> links in the app.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://bluedesignlive.github.io/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/work</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase</loc></url>
+  <url><loc>https://bluedesignlive.github.io/services</loc></url>
+  <url><loc>https://bluedesignlive.github.io/pricing</loc></url>
+  <url><loc>https://bluedesignlive.github.io/about</loc></url>
+  <url><loc>https://bluedesignlive.github.io/contact</loc></url>
+
+  <!-- Client case studies -> /work/<slug> (projects[] in src/data/site.ts) -->
+  <url><loc>https://bluedesignlive.github.io/work/andzisa-group</loc></url>
+  <url><loc>https://bluedesignlive.github.io/work/mvuleni-beds</loc></url>
+
+  <!-- Design explorations -> /showcase/<slug>/ (showcase[] in src/data/site.ts) -->
+  <url><loc>https://bluedesignlive.github.io/showcase/diova/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase/nicr/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase/svelte-agency/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase/clothing-premium/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase/ecwcew/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase/futuristic-art/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase/nice/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase/modern/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase/not-bad/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase/beautiful/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase/diova-clothing/</loc></url>
+  <url><loc>https://bluedesignlive.github.io/showcase/premium-too/</loc></url>
+</urlset>
